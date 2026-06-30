@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: aliceblue;
+}
+
+.box {
+    outline: thick double;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+code {
+    background-color: gainsboro;
+    font-size: large;
+    color: red;
+    padding: 3px;
+}
+
+circle {
+    fill: hotpink;
+    transition: r 800ms, cy 1600ms;
+}
+
+button:hover circle,
+button:focus-visible circle {
+    r: 50px;
+    cy: 100px;
+}
